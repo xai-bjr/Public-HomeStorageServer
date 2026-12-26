@@ -38,6 +38,12 @@ The application is not represented as a fully validated production deployment. B
 
 Read [the public security and operational notes](docs/index.html#security) before considering deployment.
 
+## Windows deployment readiness
+
+The private application must be installed and validated on its Windows host separately from this public website. Before using real data, prepare a supported Windows 11 Pro host, Python 3.12+, a mounted storage volume, a trusted Private network profile and a stable LAN address. Follow the private operator instructions for the actual installation, then test service startup, authentication, large-file operations, HTTPS, and a full backup restore to a separate physical device. The public website repository does not contain the server installer.
+
+Read the [public getting-started and acceptance checklist](docs/index.html#getting-started).
+
 ## Publishing this site
 
 The repository includes a GitHub Actions Pages workflow. In repository settings:
